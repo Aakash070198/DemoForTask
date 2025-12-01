@@ -35,6 +35,9 @@ public class Base {
     public static void maxize(){
         driver.manage().window().maximize();
     }
+    public void Aakash(){
+
+    }
 
 
 
